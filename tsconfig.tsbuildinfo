@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/theme.ts","./src/vite-env.d.ts","./src/components/layout.tsx","./src/components/statcard.tsx","./src/components/statuschip.tsx","./src/data/mockdata.ts","./src/pages/fleetoverview.tsx","./src/pages/maintenancescheduler.tsx","./src/pages/productionimpact.tsx","./src/pages/unitdetail.tsx"],"version":"5.9.3"}
